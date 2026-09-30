@@ -642,17 +642,6 @@ section{position:relative;overflow:hidden;}
 .sk-list li::before{content:'▸';color:var(--gold);font-size:.75rem;}
 .sk-card:hover .sk-list li{color:var(--text-mid);}
 
-/* Progress bars */
-.bars-wrap{
-    margin-top:3rem;border:1px solid var(--border);
-    padding:2rem;background:var(--panel);
-}
-.bar-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:.7rem;}
-.bar-lbl{font-family:var(--font-mono);font-size:.63rem;color:var(--text-dim);letter-spacing:1px;}
-.bar-pct{font-family:var(--font-mono);font-size:.58rem;color:var(--gold);}
-.bar-track{width:100%;height:2px;background:rgba(192,0,30,.12);margin-bottom:1rem;overflow:hidden;}
-.bar-fill{height:100%;background:linear-gradient(90deg,var(--blood),var(--rose));box-shadow:0 0 6px var(--crimson);width:0;transition:width 1.6s ease;}
-
 /* ──────────── ACHIEVEMENTS ──────────── */
 #achievements{padding:7rem 0;}
 .certs-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:3rem;flex-wrap:wrap;gap:1rem;}
@@ -1169,7 +1158,8 @@ section{position:relative;overflow:hidden;}
                 <div class="sk-icon"><span class="material-symbols-outlined">code</span></div>
                 <div class="sk-name">Programming</div>
                 <ul class="sk-list">
-                    <li>Python (Beginner)</li>
+                    <li>Python (Intermediate)</li>
+                    <li>YAML &amp; JSON</li>
                     <li>C (Basic)</li>
                     <li>CTF Challenges</li>
                     <li>Linux Environment</li>
@@ -1181,26 +1171,16 @@ section{position:relative;overflow:hidden;}
                 <div class="sk-name">DevOps &amp; Networking</div>
                 <ul class="sk-list">
                     <li>Git &amp; GitHub</li>
+                    <li>Jenkins</li>
+                    <li>Ansible Automation</li>
+                    <li>Docker &amp; Docker Compose</li>
+                    <li>GitHub Actions (CI/CD)</li>
                     <li>Grafana &amp; Prometheus</li>
-                    <li>CI/CD (GitHub Actions, Jenkins)</li>
-                    <li>Basic DevOps</li>
+                    <li>Chaos Engineering</li>
+                    <li>Linux System Administration</li>
                     <li>Networking Tools</li>
                 </ul>
             </div>
-        </div>
-        <!-- Bars -->
-        <div class="bars-wrap rv d5">
-            <div style="font-family:var(--font-title);font-size:.7rem;letter-spacing:3px;color:var(--gold);margin-bottom:1.5rem;text-transform:uppercase;text-shadow:var(--glow-gold);">Proficiency Levels</div>
-            <div class="bar-row"><span class="bar-lbl">Network Security</span><span class="bar-pct">65%</span></div>
-            <div class="bar-track"><div class="bar-fill" data-w="65%"></div></div>
-            <div class="bar-row"><span class="bar-lbl">Burp Suite</span><span class="bar-pct">55%</span></div>
-            <div class="bar-track"><div class="bar-fill" data-w="55%"></div></div>
-            <div class="bar-row"><span class="bar-lbl">Kali Linux</span><span class="bar-pct">60%</span></div>
-            <div class="bar-track"><div class="bar-fill" data-w="60%"></div></div>
-            <div class="bar-row"><span class="bar-lbl">Python</span><span class="bar-pct">40%</span></div>
-            <div class="bar-track"><div class="bar-fill" data-w="40%"></div></div>
-            <div class="bar-row"><span class="bar-lbl">CTF Challenges</span><span class="bar-pct">50%</span></div>
-            <div class="bar-track"><div class="bar-fill" data-w="50%"></div></div>
         </div>
     </div>
 </section>
@@ -1312,7 +1292,7 @@ section{position:relative;overflow:hidden;}
         <div class="rv">
             <p class="eye">Work</p>
             <h2 class="sec-title">Projects</h2>
-            <p class="sec-sub">Hands-on security projects — reconnaissance, penetration testing, and defensive security. <span style="color:var(--crimson);">Click any card</span> to explore full details.</p>
+            <p class="sec-sub">Hands-on projects — reconnaissance, penetration testing, defensive security, infrastructure automation, and chaos engineering. <span style="color:var(--crimson);">Click any card</span> to explore full details.</p>
         </div>
         <div class="proj-grid">
 
@@ -1349,7 +1329,7 @@ section{position:relative;overflow:hidden;}
                 <div class="proj-vis">
                     <div class="hex-bg"></div>
                     <span class="material-symbols-outlined">phishing</span>
-                    <div style="position:absolute;top:.8rem;right:.8rem;font-family:var(--font-mono);font-size:.55rem;letter-spacing:2px;padding:.25rem .7rem;border:1px solid var(--gold);color:var(--gold);text-transform:uppercase;background:rgba(0,0,0,.6);">In Dev</div>
+                    <div style="position:absolute;top:.8rem;right:.8rem;font-family:var(--font-mono);font-size:.55rem;letter-spacing:2px;padding:.25rem .7rem;border:1px solid rgba(0,200,80,.4);color:#00c850;text-transform:uppercase;background:rgba(0,0,0,.6);">Active</div>
                 </div>
                 <div class="proj-body">
                     <div class="proj-tags">
@@ -1365,6 +1345,62 @@ section{position:relative;overflow:hidden;}
                             View Project
                         </button>
                         <a class="proj-lnk" href="https://github.com/santhoshdodo2721/Try-Me-phishing-simulation" target="_blank" onclick="event.stopPropagation()">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ─ Project 3: Gremlin ─ -->
+            <div class="proj-card rv-l d3" onclick="openModal('gremlin')">
+                <div class="proj-vis">
+                    <div class="hex-bg"></div>
+                    <span class="material-symbols-outlined">hub</span>
+                    <div style="position:absolute;top:.8rem;right:.8rem;font-family:var(--font-mono);font-size:.55rem;letter-spacing:2px;padding:.25rem .7rem;border:1px solid var(--gold);color:var(--gold);text-transform:uppercase;background:rgba(0,0,0,.6);">In Development</div>
+                </div>
+                <div class="proj-body">
+                    <div class="proj-tags">
+                        <span class="proj-tag">Chaos Engineering</span>
+                        <span class="proj-tag">Docker</span>
+                        <span class="proj-tag">Go</span>
+                    </div>
+                    <h3 class="proj-name">Gremlin — Chaos Engineering</h3>
+                    <p class="proj-desc">A Go chaos engineering platform that injects controlled container, network, and CPU failures, measures recovery time, and reports resilience through Prometheus and Grafana.</p>
+                    <div style="display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;">
+                        <button class="proj-view-btn">
+                            <span class="material-symbols-outlined">visibility</span>
+                            View Project
+                        </button>
+                        <a class="proj-lnk" href="https://github.com/santhoshdodo2721/Gremlin" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ─ Project 4: Ansible ─ -->
+            <div class="proj-card rv-r d4" onclick="openModal('ansible')">
+                <div class="proj-vis">
+                    <div class="hex-bg"></div>
+                    <span class="material-symbols-outlined">settings_suggest</span>
+                    <div style="position:absolute;top:.8rem;right:.8rem;font-family:var(--font-mono);font-size:.55rem;letter-spacing:2px;padding:.25rem .7rem;border:1px solid rgba(0,200,80,.4);color:#00c850;text-transform:uppercase;background:rgba(0,0,0,.6);">Active</div>
+                </div>
+                <div class="proj-body">
+                    <div class="proj-tags">
+                        <span class="proj-tag">Automation</span>
+                        <span class="proj-tag">Ansible</span>
+                        <span class="proj-tag">Python</span>
+                    </div>
+                    <h3 class="proj-name">Ansible — Infrastructure Automation</h3>
+                    <p class="proj-desc">A Flask dashboard for managing Linux and Windows hosts, generating Ansible playbooks, validating changes, and automating configuration and security hardening.</p>
+                    <div style="display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;">
+                        <button class="proj-view-btn">
+                            <span class="material-symbols-outlined">visibility</span>
+                            View Project
+                        </button>
+                        <a class="proj-lnk" href="https://github.com/santhoshdodo2721/Ansible" target="_blank" rel="noopener" onclick="event.stopPropagation()">
                             <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
                             GitHub
                         </a>
@@ -1602,12 +1638,6 @@ function closeMob(){document.getElementById('mob').classList.remove('open');}
 const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('vis');}),{threshold:.12});
 document.querySelectorAll('.rv,.rv-l,.rv-r').forEach(el=>obs.observe(el));
 
-/* ── SKILL BARS ── */
-const bObs=new IntersectionObserver(es=>es.forEach(e=>{
-    if(e.isIntersecting)e.target.querySelectorAll('.bar-fill').forEach(f=>{f.style.width=f.getAttribute('data-w');});
-}),{threshold:.3});
-document.querySelectorAll('.bars-wrap').forEach(el=>bObs.observe(el));
-
 /* ── CERTS TOGGLE ── */
 function toggleCerts(show){
     document.querySelectorAll('.cert-hidden').forEach(el=>el.classList.toggle('show',show));
@@ -1657,8 +1687,8 @@ const PROJECTS = {
         title:    'PHISH-SIM',
         subtitle: 'Phishing Simulation & Awareness Tool',
         icon:     'phishing',
-        status:   'dev',
-        statusLabel: 'In Development',
+        status:   'active',
+        statusLabel: 'Active',
         desc: `PHISH-SIM is an educational phishing simulation platform designed to help cybersecurity beginners and organizations understand how phishing attacks work in practice. The tool generates realistic phishing scenarios, tracks click-through rates, and provides detailed educational feedback — all in a safe, sandboxed environment. The goal is awareness, not harm.`,
         features: [
             'Custom phishing email template builder',
@@ -1676,9 +1706,67 @@ const PROJECTS = {
             ['Platform',    'Web (Self-hosted)'],
             ['Year',        '2025'],
             ['Team',        'Solo Project'],
-            ['Status',      'In Active Development'],
+            ['Status',      'Active'],
         ],
         github: 'https://github.com/santhoshdodo2721/Try-Me-phishing-simulation',
+        linkedin: 'https://www.linkedin.com/in/santhosh-kumar-13a419338',
+        resume: 'resume@sandy.pdf',
+    },
+    gremlin: {
+        title:    'Gremlin',
+        subtitle: 'Gremlin-in-a-Box — Chaos Engineering Platform',
+        icon:     'hub',
+        status:   'dev',
+        statusLabel: 'In Development',
+        desc: `Gremlin-in-a-Box is a chaos engineering platform built in Go with zero third-party Go dependencies. It injects controlled failures into a Dockerized application, polls its health endpoint to measure recovery, and records the results as JSON reports and Prometheus metrics. A separate Go API backed by PostgreSQL serves as the application under test, with Grafana dashboards for observing resilience.`,
+        features: [
+            'Container kill, network latency, and CPU exhaustion experiments',
+            'Recovery measurement through application health checks',
+            'Hand-written Docker Engine API client using the Go standard library',
+            'Plugin interface and registry for adding attack types',
+            'Recurring experiments configured through a JSON schedule',
+            'Prometheus metrics and a read-only Grafana dashboard with eight panels',
+            'JSON reports and a GitHub Actions pipeline for automated experiments',
+        ],
+        tech: ['Go', 'Docker', 'Docker Compose', 'PostgreSQL', 'Prometheus', 'Grafana', 'tc/netem', 'stress-ng', 'GitHub Actions'],
+        info: [
+            ['Category', 'Chaos Engineering / Resilience'],
+            ['Language', 'Go'],
+            ['Platform', 'Docker / Linux'],
+            ['Year', '2026'],
+            ['Scope', 'Docker-based experiments'],
+            ['Dependencies', 'Go standard library'],
+        ],
+        github: 'https://github.com/santhoshdodo2721/Gremlin',
+        linkedin: 'https://www.linkedin.com/in/santhosh-kumar-13a419338',
+        resume: 'resume@sandy.pdf',
+    },
+    ansible: {
+        title:    'Ansible',
+        subtitle: 'Infrastructure Automation & Fleet Dashboard',
+        icon:     'settings_suggest',
+        status:   'active',
+        statusLabel: 'Active',
+        desc: `Ansible is an infrastructure automation project with a Flask web dashboard for managing Linux and Windows lab hosts. It combines inventory management and host connectivity checks with AI-assisted playbook generation, linting, dry runs, and execution. Its Linux security playbook installs UFW and fail2ban, configures firewall access for SSH, and applies system updates.`,
+        features: [
+            'Fleet dashboard with Linux and Windows host inventory management',
+            'Host connectivity checks using Ansible ping and win_ping',
+            'AI-assisted playbook generation with platform-specific tasks',
+            'Playbook linting and check-mode dry runs before execution',
+            'Per-host execution results and verification checks',
+            'Remote commands through Linux and Windows shell modules',
+            'Linux security hardening with UFW, fail2ban, and system updates',
+        ],
+        tech: ['Ansible', 'Python', 'Flask', 'YAML', 'HTML/CSS', 'JavaScript', 'ansible-lint'],
+        info: [
+            ['Category', 'Infrastructure Automation / Security'],
+            ['Backend', 'Python / Flask'],
+            ['Targets', 'Linux / Windows'],
+            ['Interface', 'Web Dashboard'],
+            ['Year', '2026'],
+            ['Status', 'Active'],
+        ],
+        github: 'https://github.com/santhoshdodo2721/Ansible',
         linkedin: 'https://www.linkedin.com/in/santhosh-kumar-13a419338',
         resume: 'resume@sandy.pdf',
     },
