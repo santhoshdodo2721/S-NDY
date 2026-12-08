@@ -3,12 +3,12 @@
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <meta name="description" content="SanthoshKumar.S — Cybersecurity Student, CTF Competitor"/>
+    <meta name="description" content="Santhosh Kumar S: cybersecurity, cloud fundamentals, and infrastructure automation projects."/>
     <meta name="keywords" content="Cybersecurity, Student, Ethical Hacking, Network Security, CTF, S@NDY"/>
     <meta name="author" content="SanthoshKumar.S"/>
-    <meta property="og:title" content="TOSH>SAN — Cybersecurity Portfolio"/>
+    <meta property="og:title" content="Santhosh Kumar S | Security &amp; Infrastructure"/>
     <meta property="og:image" content="https://i.pinimg.com/736x/c1/ae/37/c1ae3707d5b415ca1c9c9d6e23eaa0b3.jpg"/>
-    <title>— TOSH.SAN —</title>
+    <title>Santhosh Kumar S | Security &amp; Infrastructure</title>
     <link rel="icon" href="https://i.pinimg.com/736x/c1/ae/37/c1ae3707d5b415ca1c9c9d6e23eaa0b3.jpg"/>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700;800&family=Cinzel:wght@400;700;900&family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet"/>
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
@@ -1155,6 +1155,86 @@ button:disabled{opacity:.4;cursor:default;transform:none!important;box-shadow:no
 .back-top[hidden]{display:none;}
 .back-top:hover{background:var(--blood);}
 @media(max-width:768px){.project-toolbar{align-items:flex-start;}.filter-btn{padding:.6rem .8rem;}.back-top{bottom:16px;right:16px;}.hero-shortcuts{gap:1rem;}.game-panel{padding:1rem;}}
+/* Field Notes — editorial portfolio theme */
+:root{
+    color-scheme:light;
+    --blood:#234ad0;--crimson:#1f45c5;--deep-red:#163598;--rose:#5581ff;
+    --gold:#296253;--pale:#17233a;--dark:#fbf9f5;--dark2:#f1f4f9;
+    --panel:#fff;--border:#d8e0ec;--border-hi:#a3b6e2;--text-dim:#4c5d76;--text-mid:#344762;
+    --glow-red:none;--glow-rose:none;--glow-gold:none;
+    --font-body:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    --font-title:var(--font-body);--font-mono:ui-monospace,SFMono-Regular,Consolas,monospace;
+    --display:Georgia,"Times New Roman",serif;
+}
+body{background:var(--dark);color:var(--pale);font-feature-settings:"kern";}
+body::before,body::after,#bg-canvas,#cur,#cur-ring,#preloader,.blood-line,.scroll-hint{display:none!important;}
+body.cursor-active,body.cursor-active a,body.cursor-active button{cursor:auto;}
+body.cursor-active a,body.cursor-active button{cursor:pointer;}
+#nav,#nav.scrolled{top:0;left:0;right:0;min-height:68px;border:0;border-bottom:1px solid var(--border);border-radius:0;background:rgba(251,249,245,.96);box-shadow:none;padding-inline:max(1.25rem,calc((100vw - 1150px) / 2));gap:1.2rem;}
+.nav-logo{font-size:1.2rem;letter-spacing:-.04em;font-weight:800;}
+.nav-links{gap:clamp(.6rem,1.6vw,1.35rem);}
+.nav-links a{font-family:var(--font-body);font-size:.84rem;letter-spacing:0;text-transform:none;font-weight:650;}
+#nav a[aria-label="GitHub"],#nav a[aria-label="LinkedIn"]{color:var(--text-mid)!important;border-color:var(--border)!important;border-radius:7px;}
+.nav-btn,.btn-fill,.proj-view-btn{background:var(--blood);border:1px solid var(--blood);color:#fff;border-radius:8px;text-shadow:none;box-shadow:none;}
+.btn-fill:hover,.proj-view-btn:hover,.nav-btn:hover{background:var(--deep-red);border-color:var(--deep-red);color:#fff;box-shadow:none;}
+.nav-btn::before,.btn-fill::before,.btn-ghost::before{display:none;}
+.btn-ghost{background:#fff;border:1px solid var(--border);color:var(--pale);}
+.btn-ghost:hover{background:#e8efff;color:var(--crimson);border-color:var(--border-hi);}
+.mob-menu{background:var(--dark);border-color:var(--border);}
+.mob-menu a{color:var(--text-mid);background:#fff;}
+#home{min-height:0;padding:clamp(8rem,14vw,11rem) 0 clamp(4rem,8vw,7rem);background:linear-gradient(140deg,#fbf9f5 30%,#e9efff 100%);}
+.hero-grid{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(2.2rem,7vw,6rem);align-items:center;}
+.hero-kicker,.feature-label,.eye{color:var(--crimson);font-size:.73rem;line-height:1.35;letter-spacing:.16em;}
+.hero-title{max-width:12ch;color:var(--pale);font:500 clamp(3.15rem,7.4vw,7rem)/.98 var(--display);letter-spacing:-.065em;text-shadow:none;margin:.55rem 0 1.15rem;}
+.hero-sub{color:var(--gold);font:750 clamp(.93rem,1.8vw,1.15rem)/1.5 var(--font-body);letter-spacing:0;text-transform:none;margin:0 0 .7rem;}
+.hero-desc{color:var(--text-mid);line-height:1.72;margin-top:.55rem;font-size:clamp(1rem,1.35vw,1.13rem);}
+.hero-desc strong{color:var(--pale);}
+.hero-btns{gap:.65rem;}
+.hero-shortcuts{margin-top:1rem;flex-wrap:wrap;}
+.hero-shortcuts a,.project-extra a,.proj-lnk{color:var(--crimson);text-underline-offset:.22em;}
+.hero-brief{background:#fff;border:1px solid var(--border);border-radius:16px;padding:clamp(1.2rem,3.2vw,2rem);box-shadow:0 18px 44px rgba(30,56,125,.11);order:0;}
+.hero-brief-label{font:700 .71rem/1.5 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--crimson);}
+.brief-steps{list-style:none;margin:1rem 0 0;padding:0;}
+.brief-steps li{display:grid;grid-template-columns:2.1rem 1fr;gap:.75rem;padding:1rem 0;border-top:1px solid var(--border);}
+.brief-steps li:last-child{padding-bottom:0;}
+.brief-steps .mark{display:grid;place-items:center;align-self:start;min-height:2rem;border-radius:7px;background:#e8efff;color:var(--crimson);font:700 .72rem var(--font-mono);}
+.brief-steps strong,.brief-steps small{display:block;}
+.brief-steps strong{color:var(--pale);font-size:.94rem;}
+.brief-steps small{color:var(--text-dim);font-size:.81rem;line-height:1.45;margin-top:.2rem;}
+#cli,#projects,#game,#skills,#achievements,#about{padding-block:clamp(3.2rem,7vw,6rem);}
+#about,#achievements,#footer{background:var(--dark);}
+#cli,#skills,#projects,#game{background:var(--dark2);border-color:var(--border);}
+.sec-title{font:500 clamp(2.55rem,5vw,4.4rem)/1.03 var(--display);letter-spacing:-.045em;color:var(--pale);}
+.sec-title span{color:inherit!important;}
+.sec-sub,.proj-desc{color:var(--text-dim);}
+.term-win{border-radius:14px;background:#14223a;box-shadow:0 12px 32px rgba(24,48,94,.15);border-color:#2d456a;}
+.term-bar{background:#20304d;border-color:#38527a;}
+.term-title-bar{color:#c2d2eb;}
+.term-body{color:#f5f8ff;max-height:none;min-height:0;overflow:auto;}
+.tp{color:#a6c1ff;text-shadow:none;}.tc{color:#b6efda;}.to{color:#e2ebfb;opacity:1;white-space:pre-wrap;overflow-wrap:anywhere;}
+.term-body .to+.tl{margin-top:.65rem;}
+.sk-card,.cert-card,.proj-card,.stat-box,.game-panel,.project-feature{background:#fff;border-color:var(--border);border-radius:12px;box-shadow:0 4px 15px rgba(24,48,94,.06);}
+.sk-card:hover,.cert-card:hover,.proj-card:hover{transform:translateY(-2px);box-shadow:0 12px 25px rgba(24,48,94,.10);}
+.sk-icon{background:#e8efff;color:var(--crimson);}
+.proj-vis,.cert-thumb{background:repeating-linear-gradient(135deg,#e8efff 0 1px,#f1f5ff 1px 14px);}
+.proj-vis .material-symbols-outlined{color:var(--crimson);opacity:.9;}
+.hex-bg{display:none;}
+.proj-vis>div:last-child{color:#20364e!important;background:#fff!important;border:1px solid #b9c9e3!important;}
+.filter-btn{background:#fff;color:var(--pale);border-color:var(--border);}
+.filter-btn:hover,.filter-btn[aria-pressed="true"]{background:#e6eeff;color:#17399f;border-color:#a3b6e2;}
+.project-evidence{background:#edf3ff;}
+.proj-tag,.tech-pill{background:#eef3ff;color:#23449a;border-color:#cddaf1;}
+.modal-backdrop{background:rgba(18,33,59,.55);}
+.modal-box{background:#fff;color:var(--pale);border-color:var(--border);box-shadow:0 24px 70px rgba(18,33,59,.25);}
+.modal-close,.modal-hero{background:#eef3ff;color:var(--pale);}
+.modal-desc,.modal-features li{color:var(--text-mid);}
+#footer{border-color:var(--border);}
+.foot-p,.foot-ul a,.foot-bottom{color:var(--text-dim);}
+.rv,.rv-l,.rv-r{opacity:1;transform:none;}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--crimson);outline-offset:3px;}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;}.hero-title{max-width:13ch;}#nav{padding-inline:1.25rem;}.hero-brief{max-width:43rem;}}
+@media(max-width:768px){#nav,#nav.scrolled{min-height:62px;}.hero-title{font-size:clamp(3.15rem,12vw,5rem);}.hero-brief{max-width:100%;}.proj-body{padding:1.15rem;}.hero-btns{flex-wrap:wrap;}}
+
 </style>
 </head>
 <body>
@@ -1218,15 +1298,12 @@ button:disabled{opacity:.4;cursor:default;transform:none!important;box-shadow:no
         <div class="hero-grid">
             <!-- Left -->
             <div>
-                <div class="badge"><span class="pulse"></span>Zer0_Logon · MoonlitCipher Member</div>
-                <p class="hero-kicker">SECURITY · AUTOMATION · CURIOSITY</p>
-                <h1 class="hero-title glitch" data-text="WHOAMI"><span id="tw">WHOAMI</span></h1>
-                <p class="hero-sub">// <span id="roleText">CYBERSEC STUDENT</span></p>
+                <p class="hero-kicker">Cybersecurity · Cloud · Infrastructure</p>
+                <h1 class="hero-title">Santhosh Kumar S</h1>
+                <p class="hero-sub">Cybersecurity student and builder</p>
                 <p class="hero-desc">
-                    I'm <strong>SanthoshKumar.S</strong>, a 3rd year Cybersecurity student at
-                    <strong>Sri Shakthi Institute of Engineering and Technology</strong>.
-                    Passionate about ethical hacking, network security, and CTF warfare.
-                    Forging digital shields in the dark.
+                    I study cybersecurity at <strong>Sri Shakthi Institute of Engineering and Technology</strong>.
+                    My projects cover secure web applications, cloud permissions, and infrastructure automation.
                 </p>
                 <div class="hero-btns">
                     <a class="btn-fill" href="#projects">
@@ -1240,23 +1317,14 @@ button:disabled{opacity:.4;cursor:default;transform:none!important;box-shadow:no
                 </div>
                 <div class="hero-shortcuts"><a href="resume@sandy.pdf" target="_blank" rel="noopener">View resume ↗</a><a href="#skills">Explore skills ↓</a><a href="#game">Play Dino Runner →</a></div>
             </div>
-            <!-- Right -->
-            <div class="hero-img-wrap">
-                <div class="img-frame">
-                    <img class="hero-photo"
-                         src="https://i.pinimg.com/736x/c1/ae/37/c1ae3707d5b415ca1c9c9d6e23eaa0b3.jpg"
-                         alt="SanthoshKumar.S"/>
-                    <div class="id-card">
-                        <div class="id-name">SanthoshKumar.S</div>
-                        <div class="id-role">// CYBER_DEFENDER</div>
-                    </div>
-                </div>
-                <div class="side-stats">
-                    <div class="sstat"><div class="sstat-n">3rd</div><div class="sstat-l">Year</div></div>
-                    <div class="sstat"><div class="sstat-n">&infin;</div><div class="sstat-l">CTF's</div></div>
-                    <div class="sstat"><div class="sstat-n">∞</div><div class="sstat-l">Growth</div></div>
-                </div>
-            </div>
+            <aside class="hero-brief" aria-labelledby="brief-title">
+                <p class="hero-brief-label" id="brief-title">Current focus</p>
+                <ol class="brief-steps">
+                    <li><span class="mark" aria-hidden="true">01</span><span><strong>Application security</strong><small>Role-based access and private admin tools in CysLab.</small></span></li>
+                    <li><span class="mark" aria-hidden="true">02</span><span><strong>Cloud and automation</strong><small>Cloud (AWS) fundamentals, Linux, Docker Compose, and Ansible.</small></span></li>
+                    <li><span class="mark" aria-hidden="true">03</span><span><strong>Responsible disclosure</strong><small>Public Django-CRM advisory credit for a fix released in v1.14.5.</small></span></li>
+                </ol>
+            </aside>
         </div>
     </div>
     <div class="scroll-hint">
@@ -1271,7 +1339,7 @@ button:disabled{opacity:.4;cursor:default;transform:none!important;box-shadow:no
 <section id="cli">
     <div class="wrap">
         <div class="rv">
-            <p class="eye">Interactive</p>
+            <p class="eye">Profile snapshot</p>
             <h2 class="sec-title">Command Line</h2>
         </div>
         <div class="term-win rv d2">
@@ -1279,7 +1347,7 @@ button:disabled{opacity:.4;cursor:default;transform:none!important;box-shadow:no
                 <span class="td r"></span>
                 <span class="td y"></span>
                 <span class="td g"></span>
-                <span class="term-title-bar">root@sandy:~$  ▌</span>
+                <span class="term-title-bar">sandy@portfolio:~$</span>
             </div>
             <div class="term-body" id="termBody"></div>
         </div>
@@ -1296,7 +1364,7 @@ button:disabled{opacity:.4;cursor:default;transform:none!important;box-shadow:no
                 <p class="eye">Who I Am</p>
                 <h2 class="sec-title">About <span style="color:var(--gold);text-shadow:var(--glow-gold);">Me</span></h2>
                 <p style="font-family:var(--font-body);font-size:1.05rem;line-height:1.85;color:var(--text-mid);margin-bottom:1.4rem;">
-                    I'm SanthoshKumar.S, a 3rd year Cybersecurity student at
+                    I'm SanthoshKumar.S, a third-year cybersecurity student at
                     <span style="color:var(--crimson);">Sri Shakthi Institute of Engineering and Technology</span>.
                     Passionate about understanding how systems work and how to secure them against evolving threats.
                 </p>
@@ -1379,7 +1447,7 @@ button:disabled{opacity:.4;cursor:default;transform:none!important;box-shadow:no
                 <div class="sk-name">DevOps &amp; Networking</div>
                 <ul class="sk-list">
                     <li>Git &amp; GitHub</li>
-                    <li>AWS fundamentals</li>
+                    <li>Cloud (AWS) fundamentals</li>
                     <li>Jenkins</li>
                     <li>Ansible Automation</li>
                     <li>Docker &amp; Docker Compose</li>
@@ -1801,72 +1869,12 @@ button:disabled{opacity:.4;cursor:default;transform:none!important;box-shadow:no
         </div>
         <div class="foot-bottom">
             <span>&copy; 2025 SanthoshKumar.S · <span style="color:var(--crimson);">S@NDY</span></span>
-            <span>Theme: <span style="color:var(--gold);">Blood_Crimson v1.0</span> · Built with passion</span>
+            <span><span style="color:var(--gold);">Field Notes</span> · Portfolio</span>
         </div>
     </div>
 </footer>
 
 <script>
-/* ── PRELOADER ── */
-window.addEventListener('load', () => {
-    setTimeout(() => {
-        const p = document.getElementById('preloader');
-        if(p) p.classList.add('loaded');
-    }, 400); // subtle delay for smoothness
-});
-
-/* ── CURSOR ── */
-const cur=document.getElementById('cur'),ring=document.getElementById('cur-ring');
-let mx=0,my=0,rx=0,ry=0;
-document.addEventListener('pointermove', e => {
-    if (e.pointerType !== 'mouse') return;
-    if (!document.body.classList.contains('cursor-active')) { rx=e.clientX; ry=e.clientY; }
-    document.body.classList.add('cursor-active');
-    document.body.classList.toggle('cursor-hover', !!e.target.closest('a,button,[onclick]'));
-});
-document.documentElement.addEventListener('mouseleave', () => document.body.classList.remove('cursor-active'));
-window.addEventListener('blur', () => document.body.classList.remove('cursor-active'));
-document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px';});
-(function animRing(){rx+=(mx-rx)*.12;ry+=(my-ry)*.12;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(animRing);})();
-document.querySelectorAll('a,button').forEach(el=>{
-    el.addEventListener('mouseenter',()=>{cur.style.transform='translate(-50%,-50%) scale(2)';ring.style.transform='translate(-50%,-50%) scale(1.5)';ring.style.borderColor='var(--gold)';});
-    el.addEventListener('mouseleave',()=>{cur.style.transform='translate(-50%,-50%) scale(1)';ring.style.transform='translate(-50%,-50%) scale(1)';ring.style.borderColor='var(--crimson)';});
-});
-
-/* ── PARTICLE CANVAS ── */
-(function(){
-    const c=document.getElementById('bg-canvas'),x=c.getContext('2d');
-    let W,H,ps=[];
-    function resize(){W=c.width=window.innerWidth;H=c.height=window.innerHeight;}
-    resize();window.addEventListener('resize',resize);
-    class P{
-        constructor(){this.reset();}
-        reset(){
-            this.x=Math.random()*W;this.y=Math.random()*H;
-            this.s=Math.random()*1.5+.2;
-            this.vx=(Math.random()-.5)*.25;this.vy=(Math.random()-.5)*.25;
-            this.o=Math.random()*.4+.1;
-            const r=Math.random();
-            this.col=r>.75?'#d4a017':r>.5?'#ff2d55':'#c0001e';
-        }
-        update(){this.x+=this.vx;this.y+=this.vy;if(this.x<0||this.x>W||this.y<0||this.y>H)this.reset();}
-        draw(){
-            x.save();x.globalAlpha=this.o;x.fillStyle=this.col;
-            x.shadowColor=this.col;x.shadowBlur=7;
-            x.beginPath();x.arc(this.x,this.y,this.s,0,Math.PI*2);x.fill();x.restore();
-        }
-    }
-    for(let i=0;i<100;i++)ps.push(new P());
-    function drawLines(){
-        for(let i=0;i<ps.length;i++)for(let j=i+1;j<ps.length;j++){
-            const dx=ps[i].x-ps[j].x,dy=ps[i].y-ps[j].y,d=Math.sqrt(dx*dx+dy*dy);
-            if(d<110){x.save();x.globalAlpha=(1-d/110)*.06;x.strokeStyle='#c0001e';x.lineWidth=.4;x.beginPath();x.moveTo(ps[i].x,ps[i].y);x.lineTo(ps[j].x,ps[j].y);x.stroke();x.restore();}
-        }
-    }
-    function anim(){x.clearRect(0,0,W,H);ps.forEach(p=>{p.update();p.draw();});drawLines();requestAnimationFrame(anim);}
-    anim();
-})();
-
 /* ── NAVBAR SCROLL ── */
 window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('scrolled',scrollY>50));
 
@@ -1874,55 +1882,29 @@ window.addEventListener('scroll',()=>document.getElementById('nav').classList.to
 function toggleMob(){document.getElementById('mob').classList.toggle('open');}
 function closeMob(){document.getElementById('mob').classList.remove('open');}
 
-/* ── TERMINAL ── */
-(function(){
-    const lines=[
-        {cmd:'whoami',out:'sandy | zer0_logon | 3rd_year_cybersec'},
-        {cmd:'cat profile.txt',out:'Name  : SanthoshKumar.S\nOrg   : Sri Shakthi Institute of Engg & Tech\nTeam  : MoonlitCipher\nRole  : Cybersecurity Student'},
-        {cmd:'ls -la skills/',out:'network_security   ethical_hacking\nweb_security       cryptography\nctf_warfare        kali_linux'},
-        {cmd:'nmap -sV --script vuln target',out:'Starting Nmap 7.94...\n22/tcp  open  ssh    OpenSSH 8.9\n80/tcp  open  http   Apache/2.4.57\n443/tcp open  https  nginx 1.24\n[!] Possible vuln: CVE-2023-XXXX\nScan complete — 3 open ports'},
-        {cmd:'cat certs.log',out:'[+] PSG Institute     2025  ✓\n[+] REC Certificate   2025  ✓\n[+] Amirtha Program   2025  ✓\n[+] KPR Certificate   2025  ✓\n[+] SIET CTF Award    2025  ✓\n[+] SIET Hackathon    2025  ✓'},
-        {cmd:'echo $MISSION',out:'Defend. Learn. Evolve.'},
+/* ── TERMINAL PROFILE ── */
+(() => {
+    const rows = [
+        ['whoami','Santhosh Kumar S · Cybersecurity student'],
+        ['cat focus.txt','Application security · Cloud (AWS) fundamentals · Infrastructure automation'],
+        ['ls projects/','CysLab Research Portal · Team30 prototype · Gremlin · Ansible'],
     ];
-    const body=document.getElementById('termBody');
-    let li=0;
-    function next(){
-        if(!body)return;
-        const {cmd,out}=lines[li%lines.length];li++;
-        // Build line
-        const row=document.createElement('div');row.className='tl';
-        const pr=document.createElement('span');pr.className='tp';pr.textContent='root@sandy:~$ ';
-        const tc=document.createElement('span');tc.className='tc';
-        const cur=document.createElement('span');cur.className='tcur';
-        row.appendChild(pr);row.appendChild(tc);row.appendChild(cur);
-        body.appendChild(row);body.scrollTop=body.scrollHeight;
-        let i=0;
-        function type(){
-            if(i<=cmd.length){tc.textContent=cmd.substring(0,i);i++;body.scrollTop=body.scrollHeight;setTimeout(type,62);}
-            else{cur.style.display='none';setTimeout(()=>{
-                const o=document.createElement('div');o.className='to';o.textContent=out;
-                body.appendChild(o);body.scrollTop=body.scrollHeight;
-                while(body.children.length>22)body.removeChild(body.firstChild);
-                setTimeout(next,1400);
-            },320);}
-        }
-        type();
+    const terminal = document.getElementById('termBody');
+    for (const [command, output] of rows) {
+        const line = document.createElement('div');
+        line.className = 'tl';
+        const prompt = document.createElement('span');
+        prompt.className = 'tp';
+        prompt.textContent = 'sandy@portfolio:~$ ';
+        const input = document.createElement('span');
+        input.className = 'tc';
+        input.textContent = command;
+        line.append(prompt, input);
+        const result = document.createElement('div');
+        result.className = 'to';
+        result.textContent = output;
+        terminal.append(line, result);
     }
-    setTimeout(next,600);
-})();
-
-/* ── HERO TYPEWRITER ── */
-(function(){
-    const phrases=['WHOAMI','ZER0_LOGON','S@NDY','TOSH.SAN'];
-    const el=document.getElementById('tw');if(!el)return;
-    let pi=0,ci=0,del=false;
-    function tick(){
-        const cur=phrases[pi];
-        if(!del){el.textContent=cur.substring(0,ci+1);ci++;if(ci===cur.length){del=true;return setTimeout(tick,2200);}}
-        else{el.textContent=cur.substring(0,ci-1);ci--;if(ci===0){del=false;pi=(pi+1)%phrases.length;}}
-        setTimeout(tick,del?38:85);
-    }
-    tick();
 })();
 
 /* ── SCROLL REVEAL ── */
@@ -2136,12 +2118,6 @@ function openModal(id) {
             Back
         </button>
     `;
-    // Re-apply cursor hover to newly injected links
-    document.querySelectorAll('#modalActions a, #modalActions button').forEach(el => {
-        el.addEventListener('mouseenter', () => { cur.style.transform='translate(-50%,-50%) scale(2)'; ring.style.transform='translate(-50%,-50%) scale(1.5)'; ring.style.borderColor='var(--gold)'; });
-        el.addEventListener('mouseleave', () => { cur.style.transform='translate(-50%,-50%) scale(1)'; ring.style.transform='translate(-50%,-50%) scale(1)'; ring.style.borderColor='var(--crimson)'; });
-    });
-
     // Open
     const bd = document.getElementById('modalBackdrop');
     bd.classList.add('open');
