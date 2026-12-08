@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Publicly credited security disclosures by Santhosh Kumar S, with advisory IDs and publication status.">
+<title>Security Disclosures | Santhosh Kumar S</title>
+<style>
+:root{color-scheme:light;--page:#fbf9f5;--ink:#17233a;--text:#344762;--quiet:#4c5d76;--brand:#1f45c5;--soft:#e8efff;--line:#d8e0ec;--green:#296253;--white:#fff;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--page)}
+*{box-sizing:border-box}body{margin:0;line-height:1.65}a{color:var(--brand);text-underline-offset:.22em}a:focus-visible{outline:3px solid var(--brand);outline-offset:4px}
+.skip{position:absolute;top:.5rem;left:1rem;padding:.6rem 1rem;background:#fff;transform:translateY(-175%);z-index:2}.skip:focus{transform:none}
+.wrap{width:min(100% - 2rem,68rem);margin-inline:auto}header{border-bottom:1px solid var(--line)}
+nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:1rem}nav a{font-size:.9rem;font-weight:650}nav .brand{font-size:1.2rem;font-weight:850;text-decoration:none;letter-spacing:-.045em}.nav-links{display:flex;align-items:center;gap:clamp(.7rem,3vw,1.7rem);flex-wrap:wrap}
+.hero{padding:clamp(3.5rem,8vw,6.7rem) 0 clamp(2rem,6vw,4.5rem);background:linear-gradient(135deg,var(--page) 20%,#e9efff 100%);border-bottom:1px solid var(--line)}
+.eyebrow{font:750 .72rem ui-monospace,monospace;text-transform:uppercase;letter-spacing:.16em;color:var(--brand);margin:0 0 .65rem}
+h1{font:500 clamp(2.75rem,7vw,5.5rem)/1 Georgia,serif;letter-spacing:-.065em;margin:0 0 1.1rem}p{margin:0;color:var(--text)}.hero p:last-child{max-width:62ch;font-size:1.05rem}
+.records{padding-block:clamp(2rem,7vw,4.6rem)}.record-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.entry{border:1px solid var(--line);border-radius:14px;background:var(--white);padding:clamp(1.1rem,3vw,1.9rem);min-width:0;box-shadow:0 4px 15px rgba(24,48,94,.06)}
+.entry h2{font:500 clamp(1.7rem,3.7vw,2.6rem)/1.12 Georgia,serif;letter-spacing:-.042em;margin:.6rem 0 .35rem}.entry .badge{display:inline-block;font-size:.78rem;font-weight:750;color:var(--green);background:#e7f4ee;padding:.24rem .6rem;border-radius:5px}.entry .badge.credit{color:#214199;background:var(--soft)}
+.record-id{font-size:.88rem;color:var(--brand);overflow-wrap:anywhere}.summary{margin:1.05rem 0}.entry dl{margin:1rem 0 0;border-top:1px solid var(--line);padding-top:.9rem}.entry dl div{display:grid;grid-template-columns:minmax(4.6rem,.6fr) minmax(0,1.4fr);gap:.5rem;padding:.23rem 0}.entry dt{color:var(--quiet);font-size:.86rem}.entry dd{margin:0;color:var(--ink);font-size:.88rem;overflow-wrap:anywhere}
+.private-note{margin-top:1.3rem;padding:1rem 1.2rem;border-left:3px solid var(--brand);background:var(--soft)}.private-note h2{font-size:1rem;margin:0 0 .28rem}.private-note p{font-size:.92rem}footer{border-top:1px solid var(--line);padding:1.35rem 0 2rem;font-size:.87rem}
+@media(max-width:660px){.record-grid{grid-template-columns:1fr}nav{gap:.5rem}.nav-links a{font-size:.8rem}nav .brand{font-size:1.05rem}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to disclosures</a>
+<header><nav class="wrap" aria-label="Portfolio navigation">
+<a class="brand" href="./">S@NDY</a>
+<div class="nav-links"><a href="./#projects">Projects</a><a href="./#skills">Skills</a><a href="./security-disclosures.html" aria-current="page">Disclosures</a></div>
+</nav></header>
+<main id="main">
+<section class="hero" aria-labelledby="title"><div class="wrap">
+<p class="eyebrow">Open-source security research</p>
+<h1 id="title">Security Disclosures</h1>
+<p>My publicly credited reports, with a clear distinction between a published advisory and acknowledgment in a maintainer’s changelog.</p>
+</div></section>
+<section class="wrap records" aria-label="Public disclosure records">
+<div class="record-grid">
+<article class="entry" aria-labelledby="django-title">
+<span class="badge">Advisory published</span>
+<h2 id="django-title">Django-CRM</h2>
+<code class="record-id">GHSA-7p55-wj7g-mh8h</code>
+<p class="summary">I reported a weakness in the protections for passwordless sign-in requests. The maintainers credited me in the published advisory.</p>
+<dl>
+<div><dt>Credit</dt><dd>Reporter · @santhoshdodo2721</dd></div>
+<div><dt>Published</dt><dd><time datetime="2026-10-02">2 October 2026</time></dd></div>
+<div><dt>Fix</dt><dd>v1.14.5</dd></div>
+<div><dt>Project</dt><dd><a href="https://github.com/Django-CRM/Django-CRM">Django-CRM on GitHub</a></dd></div>
+</dl>
+</article>
+<article class="entry" aria-labelledby="invoice-title">
+<span class="badge credit">Public maintainer credit</span>
+<h2 id="invoice-title">InvoicePlane</h2>
+<code class="record-id">GHSA-w6fv-2f29-rc6g</code>
+<p class="summary">The maintainers publicly credited my report about payment-state handling. The GHSA ID appears in their public changelog; publication of the advisory itself is not confirmed here.</p>
+<dl>
+<div><dt>Credit</dt><dd>Responsible disclosure · @santhoshdodo2721</dd></div>
+<div><dt>Public record</dt><dd>Maintainer changelog</dd></div>
+<div><dt>Project</dt><dd><a href="https://github.com/InvoicePlane/InvoicePlane">InvoicePlane on GitHub</a></dd></div>
+</dl>
+</article>
+</div>
+<aside class="private-note" aria-labelledby="private-title">
+<h2 id="private-title">Unpublished reports</h2>
+<p>I’ve submitted additional reports privately to maintainers. I don’t list the affected projects, identifiers, or technical details unless the maintainers make them public.</p>
+</aside>
+</section>
+</main>
+<footer><div class="wrap"><a href="./#projects">← Back to portfolio projects</a></div></footer>
+</body>
+</html>
