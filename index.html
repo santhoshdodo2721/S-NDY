@@ -1117,6 +1117,22 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 .proj-grid{margin-top:1.25rem;}
 .proj-card{display:flex;flex-direction:column;cursor:pointer;}
 .proj-card[hidden]{display:none;}
+.project-feature {grid-column:1/-1; display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); border-color:var(--border-hi); border-radius:18px;}
+.project-feature .proj-body {display:flex; flex-direction:column; align-items:flex-start; justify-content:center; padding:clamp(1.25rem,5vw,3rem);}
+.project-feature .proj-name {color:var(--pale); font-size:clamp(1.35rem,3.5vw,2.3rem); text-transform:none; letter-spacing:-.02em;}
+.project-feature .proj-desc {max-width:57ch;}
+.project-feature .proj-lnk {min-height:44px; padding:0 .25rem;}
+.feature-label {margin:0 0 .85rem; color:var(--gold); font: .72rem var(--font-mono); letter-spacing:.14em; text-transform:uppercase;}
+.project-actions {display:flex; flex-wrap:wrap; gap:.55rem 1.15rem; align-items:center;}
+.project-evidence {display:grid; gap:1rem; padding:clamp(1.25rem,4vw,2.25rem); margin:0; list-style:none; background:rgba(114,224,191,.045); border-left:1px solid var(--border);}
+.project-evidence li {display:grid; gap:.15rem; color:var(--text-mid); font-size:.9rem; line-height:1.45;}
+.project-evidence strong {color:var(--pale); font-weight:650;}
+.project-extra {margin-top:2rem; border-top:1px solid var(--border); padding-top:1.4rem;}
+.project-extra h3 {color:var(--pale); font-size:1.05rem; margin-bottom:.55rem;}
+.project-extra ul {color:var(--text-mid); list-style:disc; padding-left:1.25rem; line-height:1.75;}
+.project-extra a {color:var(--gold); text-underline-offset:.18em;}
+@media(max-width:720px){.project-feature{grid-template-columns:1fr;}.project-evidence{border-left:0;border-top:1px solid var(--border);}}
+
 .proj-body{display:flex;flex-direction:column;flex:1;}
 .proj-body>div:last-child{margin-top:auto;padding-top:.5rem;}
 .proj-card:focus-visible{outline:2px solid var(--gold);outline-offset:4px;}
@@ -1363,6 +1379,7 @@ button:disabled{opacity:.4;cursor:default;transform:none!important;box-shadow:no
                 <div class="sk-name">DevOps &amp; Networking</div>
                 <ul class="sk-list">
                     <li>Git &amp; GitHub</li>
+                    <li>AWS fundamentals</li>
                     <li>Jenkins</li>
                     <li>Ansible Automation</li>
                     <li>Docker &amp; Docker Compose</li>
@@ -1484,7 +1501,7 @@ button:disabled{opacity:.4;cursor:default;transform:none!important;box-shadow:no
         <div class="rv">
             <p class="eye">Work</p>
             <h2 class="sec-title">Projects</h2>
-            <p class="sec-sub">Hands-on projects — reconnaissance, penetration testing, defensive security, infrastructure automation, and chaos engineering. <span style="color:var(--crimson);">Click any card</span> to explore full details.</p>
+            <p class="sec-sub">Explore my cybersecurity, cloud, and infrastructure work. Each entry makes clear what I built and what is still a prototype.</p>
         </div>
         <div class="project-toolbar">
             <div class="project-filters" role="group" aria-label="Filter projects">
@@ -1492,9 +1509,38 @@ button:disabled{opacity:.4;cursor:default;transform:none!important;box-shadow:no
                 <button class="filter-btn" data-filter="security" aria-pressed="false">Cybersecurity</button>
                 <button class="filter-btn" data-filter="infra" aria-pressed="false">Infrastructure</button>
             </div>
-            <span class="project-count" id="projectCount" role="status" aria-live="polite">4 projects</span>
+            <span class="project-count" id="projectCount" role="status" aria-live="polite">6 projects</span>
         </div>
         <div class="proj-grid">
+            <article class="proj-card project-feature" data-category="security infra" aria-labelledby="cyslab-title">
+                <div class="proj-body">
+                    <p class="feature-label">Featured project · Working lab portal</p>
+                    <h3 class="proj-name" id="cyslab-title">CysLab Research Portal</h3>
+                    <p class="proj-desc">A portal for the Sri Shakthi cybersecurity lab. Visitors can browse projects, published research, and achievements, while lab admins manage the content from a separate dashboard.</p>
+                    <div class="proj-tags">
+                        <span class="proj-tag">React</span><span class="proj-tag">Express</span>
+                        <span class="proj-tag">MongoDB</span><span class="proj-tag">Docker Compose</span>
+                    </div>
+                    <div class="project-actions">
+                        <button class="proj-view-btn" type="button" onclick="openModal('cyslab')">View CysLab details</button>
+                        <a class="proj-lnk" href="https://github.com/santhoshdodo2721/Cys-lab-portal-" target="_blank" rel="noopener noreferrer">View CysLab on GitHub ↗</a>
+                    </div>
+                </div>
+                <ul class="project-evidence" aria-label="CysLab engineering decisions">
+                    <li><strong>Public browsing, restricted editing</strong><span>Server-side role checks keep content changes admin-only.</span></li>
+                    <li><strong>Reproducible local setup</strong><span>Docker Compose runs the interface, API, and database together.</span></li>
+                    <li><strong>Persistent lab records</strong><span>MongoDB stores entries; GridFS handles attachments.</span></li>
+                </ul>
+            </article>
+
+            <article class="proj-card" data-category="security infra" aria-labelledby="team30-title">
+                <div class="proj-body">
+                    <p class="feature-label">Team30 · Prototype</p>
+                    <div class="proj-tags"><span class="proj-tag">Cloud IAM</span><span class="proj-tag">Risk visualization</span></div>
+                    <h3 class="proj-name" id="team30-title">Cloud Permission Risk Visualizer</h3>
+                    <p class="proj-desc">An early team demo that maps cloud identity and permission relationships so reviewers can see where access is broader than intended. Built for review and discussion, not production deployment.</p>
+                </div>
+            </article>
 
             <!-- ─ Project 1: HELIO ─ -->
             <div class="proj-card rv-l d1" data-category="security" tabindex="0" aria-label="Explore Helio project" onclick="openModal('helio')">
@@ -1609,6 +1655,15 @@ button:disabled{opacity:.4;cursor:default;transform:none!important;box-shadow:no
             </div>
 
         </div>
+        <aside class="project-extra" aria-labelledby="other-work">
+                <h3 id="other-work">Security research and practice</h3>
+                <ul>
+                    <li><strong>Django-CRM:</strong> credited for reporting a security issue fixed in v1.14.5 (GHSA-7p55-wj7g-mh8h).</li>
+                    <li><strong>BlackOps:</strong> an independent security lab project.</li>
+                    <li><strong>Writeups:</strong> notes from cybersecurity exercises and CTF practice.</li>
+                    <li><strong><a href="https://github.com/santhoshdodo2721/Problem-solving-leetcode" target="_blank" rel="noopener noreferrer">LeetCode practice</a>:</strong> solutions organized by topic.</li>
+                </ul>
+        </aside>
     </div>
 </section>
 
@@ -1739,7 +1794,7 @@ button:disabled{opacity:.4;cursor:default;transform:none!important;box-shadow:no
                     <div class="foot-h">Status</div>
                     <div style="display:flex;align-items:center;gap:.5rem;font-family:var(--font-mono);font-size:.62rem;color:var(--crimson);">
                         <span style="width:7px;height:7px;border-radius:50%;background:var(--crimson);box-shadow:var(--glow-red);animation:pulse 1.5s infinite;display:inline-block;"></span>
-                        Open to internships
+                        Open to internships and entry-level roles
                     </div>
                 </div>
             </div>
@@ -1890,6 +1945,26 @@ window.addEventListener('scroll',()=>{
 
 /* ── PROJECT MODAL ── */
 const PROJECTS = {
+    cyslab: {
+        title: 'CysLab Research Portal',
+        subtitle: 'Cybersecurity Lab Showcase & Admin Dashboard',
+        icon: 'dashboard',
+        status: 'active',
+        statusLabel: 'Working Project',
+        desc: 'A responsive portal for the Sri Shakthi cybersecurity lab. Public visitors can browse the lab’s projects, research records, and achievements without signing in. Lab administrators can manage that content through a separate dashboard.',
+        features: [
+            'Public project, research, and achievement views with search',
+            'Admin-only content creation and editing with server-side role checks',
+            'HTTP-only session cookie and bcrypt password hashing',
+            'Persistent MongoDB content with GridFS attachments',
+            'Docker Compose for the local frontend, API, and database',
+        ],
+        tech: ['React', 'Vite', 'Express', 'MongoDB', 'GridFS', 'Docker Compose'],
+        info: [['Category', 'Full-stack security engineering'], ['Deployment', 'Documented local setup'], ['Audience', 'Cybersecurity lab and visitors']],
+        github: 'https://github.com/santhoshdodo2721/Cys-lab-portal-',
+        linkedin: 'https://www.linkedin.com/in/santhosh-kumar-13a419338',
+        resume: 'resume@sandy.pdf',
+    },
     helio: {
         title:    'HELIO',
         subtitle: 'Complete Reconnaissance Tool',
@@ -2218,10 +2293,10 @@ class DinoRunnerModel {
         for (const item of filters) item.setAttribute('aria-pressed', String(item === button));
         let count = 0;
         for (const card of cards) {
-            card.hidden = button.dataset.filter !== 'all' && card.dataset.category !== button.dataset.filter;
+            card.hidden = button.dataset.filter !== 'all' && !card.dataset.category.split(/\s+/).includes(button.dataset.filter);
             if (!card.hidden) { card.classList.add('vis'); count++; }
         }
-        document.getElementById('projectCount').textContent = count + ' projects';
+        document.getElementById('projectCount').textContent = count + (count === 1 ? ' project' : ' projects');
     });
     for (const card of cards) card.addEventListener('keydown', event => {
         if (event.target === card && (event.key === 'Enter' || event.key === ' ')) { event.preventDefault(); card.click(); }
