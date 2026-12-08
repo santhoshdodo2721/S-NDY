@@ -1592,7 +1592,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
                 <button class="filter-btn" data-filter="security" aria-pressed="false">Cybersecurity</button>
                 <button class="filter-btn" data-filter="infra" aria-pressed="false">Infrastructure</button>
             </div>
-            <span class="project-count" id="projectCount" role="status" aria-live="polite">6 projects</span>
+            <span class="project-count" id="projectCount" role="status" aria-live="polite">5 projects</span>
         </div>
         <div class="proj-grid">
             <article class="proj-card project-feature" data-category="security infra" aria-labelledby="cyslab-title">
@@ -1614,15 +1614,6 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
                     <li><strong>Reproducible local setup</strong><span>Docker Compose runs the interface, API, and database together.</span></li>
                     <li><strong>Persistent lab records</strong><span>MongoDB stores entries; GridFS handles attachments.</span></li>
                 </ul>
-            </article>
-
-            <article class="proj-card" data-category="security infra" aria-labelledby="team30-title">
-                <div class="proj-body">
-                    <p class="feature-label">Team30 · Prototype</p>
-                    <div class="proj-tags"><span class="proj-tag">Cloud IAM</span><span class="proj-tag">Risk visualization</span></div>
-                    <h3 class="proj-name" id="team30-title">Cloud Permission Risk Visualizer</h3>
-                    <p class="proj-desc">An early team demo that maps cloud identity and permission relationships so reviewers can see where access is broader than intended. Built for review and discussion, not production deployment.</p>
-                </div>
             </article>
 
             <!-- ─ Project 1: HELIO ─ -->
@@ -1903,7 +1894,7 @@ function closeMob(){document.getElementById('mob').classList.remove('open');}
     const rows = [
         ['whoami','Santhosh Kumar S · Cybersecurity student'],
         ['cat focus.txt','Application security · Cloud (AWS) fundamentals · Infrastructure automation'],
-        ['ls projects/','CysLab Research Portal · Team30 prototype · Gremlin · Ansible'],
+        ['ls projects/','CysLab Research Portal · Gremlin · Ansible'],
     ];
     const terminal = document.getElementById('termBody');
     for (const [command, output] of rows) {
