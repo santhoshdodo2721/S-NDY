@@ -20,8 +20,13 @@ h1{font:500 clamp(2.75rem,7vw,5.5rem)/1 Georgia,serif;letter-spacing:-.065em;mar
 .private-note{margin-top:1.3rem;padding:1rem 1.2rem;border-left:3px solid var(--brand);background:var(--soft)}.private-note h2{font-size:1rem;margin:0 0 .28rem}.private-note p{font-size:.92rem}footer{border-top:1px solid var(--line);padding:1.35rem 0 2rem;font-size:.87rem}
 @media(max-width:660px){.record-grid{grid-template-columns:1fr}nav{gap:.5rem}.nav-links a{font-size:.8rem}nav .brand{font-size:1.05rem}}
 </style>
+<link rel="stylesheet" href="./portfolio-motion.css">
 </head>
 <body>
+<div class="pm-progress" aria-hidden="true"></div>
+<button class="pm-switch" type="button" aria-label="Pause decorative motion" aria-pressed="false" hidden>
+    <span class="pm-switch-dot" aria-hidden="true"></span><span class="pm-switch-text">Motion: on</span>
+</button>
 <a class="skip" href="#main">Skip to disclosures</a>
 <header><nav class="wrap" aria-label="Portfolio navigation">
 <a class="brand" href="./">S@NDY</a>
@@ -66,5 +71,6 @@ h1{font:500 clamp(2.75rem,7vw,5.5rem)/1 Georgia,serif;letter-spacing:-.065em;mar
 </section>
 </main>
 <footer><div class="wrap"><a href="./#projects">← Back to portfolio projects</a></div></footer>
+<script src="./portfolio-motion.js" defer></script>
 </body>
 </html>

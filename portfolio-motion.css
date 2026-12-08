@@ -1,0 +1,33 @@
+/* Field Notes motion layer. Content stays visible when JavaScript is off. */
+:root{--pm-blue:#234ad0;--pm-mint:#2f8570;--pm-ink:#17233a;--pm-ease:cubic-bezier(.22,.64,.26,1)}
+.pm-progress{position:fixed;top:0;left:0;width:100%;height:3px;z-index:9999;pointer-events:none;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,#3666f1,#2f8570)}
+.pm-switch[hidden]{display:none}
+.pm-switch{position:fixed;bottom:.85rem;left:.85rem;z-index:895;display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:.35rem .8rem;border:1px solid #b7c5df;border-radius:99px;background:#fff;color:var(--pm-ink);font:650 .78rem/1.25 system-ui,sans-serif;box-shadow:0 3px 18px #17233a14;cursor:pointer}
+.pm-switch:hover{background:#edf3ff;border-color:#809bde}
+.pm-switch:focus-visible{outline:3px solid var(--pm-blue);outline-offset:3px}
+.pm-switch-dot{display:inline-block;width:.53rem;height:.53rem;border-radius:50%;background:var(--pm-mint)}
+.pm-switch[aria-pressed="true"] .pm-switch-dot,.pm-switch:disabled .pm-switch-dot{background:#6c7891}
+.pm-switch:disabled{color:#435471;cursor:auto}
+.pm-track{position:relative;display:block;width:100%;height:auto;aspect-ratio:420/118;margin:.9rem 0 .25rem;isolation:isolate;color:var(--pm-blue);border:1px solid #dce6fb;border-radius:12px;background:radial-gradient(ellipse at 16% 75%,#deebff 0%,transparent 58%),linear-gradient(110deg,#f7faff,#edf6f3);overflow:hidden}
+.pm-track .pm-route{stroke:#8da6de;stroke-width:1.35;stroke-dasharray:4 4;fill:none}
+.pm-track .pm-node{stroke:#6184cd;stroke-width:1.4;fill:#f8fbff}
+.pm-track .pm-packet{opacity:0;fill:#2b60dd}
+.pm-track .pm-packet-b{fill:#267a64}
+.pm-track .pm-ring{stroke:#4f70c8;stroke-width:1.2;fill:none;transform-box:fill-box;transform-origin:center}
+.pm-track.pm-playing .pm-route{animation:pm-dash 2.5s linear infinite}
+.pm-track.pm-playing .pm-packet-a{animation:pm-trip-a 4.2s linear infinite}
+.pm-track.pm-playing .pm-packet-b{animation:pm-trip-b 4.2s -2.1s linear infinite}
+.pm-track.pm-playing .pm-ring{animation:pm-ring 3.6s ease-out infinite}
+.pm-track.pm-playing .pm-ring-last{animation-delay:1.8s}
+@keyframes pm-dash{to{stroke-dashoffset:-16}}
+@keyframes pm-trip-a{0%{transform:translate(0,0);opacity:0}10%,88%{opacity:1}47%{transform:translate(138px,0)}57%{transform:translate(138px,-25px)}100%{transform:translate(277px,-25px);opacity:0}}
+@keyframes pm-trip-b{0%{transform:translate(0,0);opacity:0}10%,90%{opacity:1}48%{transform:translate(-139px,0)}60%{transform:translate(-139px,25px)}100%{transform:translate(-277px,25px);opacity:0}}
+@keyframes pm-ring{0%{scale:1;opacity:.62}60%,100%{scale:1.55;opacity:0}}
+html[data-portfolio-motion="on"] #home .hero-brief,html[data-portfolio-motion="on"] .proj-card,html[data-portfolio-motion="on"] .sk-card,html[data-portfolio-motion="on"] .cert-card,html[data-portfolio-motion="on"] .records .entry,html[data-portfolio-motion="on"] #game .game-panel{transition:transform .3s var(--pm-ease),border-color .3s ease,box-shadow .3s ease}
+@media (hover:hover) and (pointer:fine){
+ html[data-portfolio-motion="on"] #home .hero-brief:hover,html[data-portfolio-motion="on"] .records .entry:hover,html[data-portfolio-motion="on"] #game .game-panel:hover{transform:translateY(-3px);box-shadow:0 14px 35px #17346719;border-color:#a3b6e2}
+}
+html[data-portfolio-motion="off"]{scroll-behavior:auto!important}
+html[data-portfolio-motion="off"] *,html[data-portfolio-motion="off"] *::before,html[data-portfolio-motion="off"] *::after{animation:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:460px){.pm-switch{bottom:.6rem;left:.6rem}.pm-track{margin-top:.7rem}}

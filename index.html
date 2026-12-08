@@ -1236,8 +1236,13 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 @media(max-width:768px){#nav,#nav.scrolled{min-height:62px;}.hero-title{font-size:clamp(3.15rem,12vw,5rem);}.hero-brief{max-width:100%;}.proj-body{padding:1.15rem;}.hero-btns{flex-wrap:wrap;}}
 
 </style>
+<link rel="stylesheet" href="./portfolio-motion.css">
 </head>
 <body>
+<div class="pm-progress" aria-hidden="true"></div>
+<button class="pm-switch" type="button" aria-label="Pause decorative motion" aria-pressed="false" hidden>
+    <span class="pm-switch-dot" aria-hidden="true"></span><span class="pm-switch-text">Motion: on</span>
+</button>
 <a class="skip-link" href="#projects">Skip to projects</a>
 
 <!-- ══ PRELOADER ══ -->
@@ -1274,7 +1279,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
            onmouseenter="this.style.borderColor='var(--crimson)';this.style.color='var(--crimson)';this.style.boxShadow='var(--glow-red)';" onmouseleave="this.style.borderColor='rgba(192,0,30,.3)';this.style.color='rgba(245,198,203,.5)';this.style.boxShadow='none';">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
         </a>
-        <button class="nav-btn" onclick="document.getElementById('footer').scrollIntoView({behavior:'smooth'})"><span>Contact</span></button>
+        <button class="nav-btn" onclick="document.getElementById('footer').scrollIntoView()"><span>Contact</span></button>
     </div>
     <button class="hamburger" id="ham" onclick="toggleMob()" aria-label="menu">
         <span></span><span></span><span></span>
@@ -1321,6 +1326,14 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
             </div>
             <aside class="hero-brief" aria-labelledby="brief-title">
                 <p class="hero-brief-label" id="brief-title">Current focus</p>
+                <svg class="pm-track" viewBox="0 0 420 118" aria-hidden="true" focusable="false">
+  <path d="M30 29h360M30 58h360M30 87h360M72 17v82m138-82v82m139-82v82" stroke="#dbe6f6" fill="none"/>
+  <path class="pm-route" d="M72 70h138V45h139"/>
+  <circle class="pm-ring" cx="72" cy="70" r="17"/><circle class="pm-ring pm-ring-last" cx="349" cy="45" r="17"/>
+  <circle class="pm-node" cx="72" cy="70" r="13"/><circle class="pm-node" cx="210" cy="57.5" r="13"/><circle class="pm-node" cx="349" cy="45" r="13"/>
+  <path d="m67 70 4 4 7-8m127-12h10v7h-10z m139-8 5-5 5 5-5 5z" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="pm-packet pm-packet-a" cx="72" cy="70" r="3.5"/><circle class="pm-packet pm-packet-b" cx="349" cy="45" r="3.5"/>
+</svg>
                 <ol class="brief-steps">
                     <li><span class="mark" aria-hidden="true">01</span><span><strong>Application security</strong><small>Role-based access and private admin tools in CysLab.</small></span></li>
                     <li><span class="mark" aria-hidden="true">02</span><span><strong>Cloud and automation</strong><small>Cloud (AWS) fundamentals, Linux, Docker Compose, and Ansible.</small></span></li>
@@ -1384,7 +1397,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
                         <span class="material-symbols-outlined" style="font-size:.95rem;">download</span>
                         Download Resume
                     </a>
-                    <button class="btn-ghost" onclick="document.getElementById('footer').scrollIntoView({behavior:'smooth'})">
+                    <button class="btn-ghost" onclick="document.getElementById('footer').scrollIntoView()">
                         <span class="material-symbols-outlined" style="font-size:.95rem;">mail</span>
                         Get In Touch
                     </button>
@@ -1911,8 +1924,7 @@ function closeMob(){document.getElementById('mob').classList.remove('open');}
 })();
 
 /* ── SCROLL REVEAL ── */
-const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('vis');}),{threshold:.12});
-document.querySelectorAll('.rv,.rv-l,.rv-r').forEach(el=>obs.observe(el));
+// Section entrance effects are handled by the shared portfolio motion layer.
 
 /* ── CERTS TOGGLE ── */
 function toggleCerts(show){
@@ -2292,5 +2304,6 @@ class DinoRunnerModel {
     window.addEventListener('scroll', updateBack, {passive:true}); updateBack();
 })();
 </script>
+<script src="./portfolio-motion.js" defer></script>
 </body>
 </html>
