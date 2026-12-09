@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Publicly credited security disclosures by Santhosh Kumar S, with advisory IDs and publication status.">
+<meta name="description" content="Open-source security research and responsible disclosure credits by Santhosh Kumar S.">
 <title>Security Disclosures | Santhosh Kumar S</title>
 <style>
 :root{color-scheme:dark;--page:#0b0d12;--ink:#f7ecf0;--text:#e3cfd7;--quiet:#bda5b4;--brand:#ff788b;--soft:#351424;--line:#562734;--green:#90e0bd;--white:#18121b;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--page)}
@@ -31,7 +31,7 @@ h1{font:500 clamp(2.75rem,7vw,5.5rem)/1 Georgia,serif;letter-spacing:-.065em;mar
 <section class="hero" aria-labelledby="title"><div class="wrap">
 <p class="eyebrow">Open-source security research</p>
 <h1 id="title">Security Disclosures</h1>
-<p>My publicly credited reports, with a clear distinction between a published advisory and acknowledgment in a maintainer’s changelog.</p>
+<p>My open-source security research, with published advisories and maintainer credits listed separately from other projects I’ve researched.</p>
 </div></section>
 <section class="wrap records" aria-label="Public disclosure records">
 <div class="record-grid">
@@ -39,26 +39,30 @@ h1{font:500 clamp(2.75rem,7vw,5.5rem)/1 Georgia,serif;letter-spacing:-.065em;mar
 <span class="badge">Advisory published</span>
 <h2 id="django-title">Django-CRM</h2>
 <code class="record-id">GHSA-7p55-wj7g-mh8h</code>
-<p class="summary">I reported a weakness in the protections for passwordless sign-in requests. The maintainers credited me in the published advisory.</p>
+<p class="summary">The maintainers credited me as the reporter in the published advisory.</p>
 <dl>
 <div><dt>Credit</dt><dd>Reporter · @santhoshdodo2721</dd></div>
 <div><dt>Published</dt><dd><time datetime="2026-10-02">2 October 2026</time></dd></div>
 <div><dt>Fix</dt><dd>v1.14.5</dd></div>
-<div><dt>Project</dt><dd><a href="https://github.com/Django-CRM/Django-CRM">Django-CRM on GitHub</a></dd></div>
+<div><dt>Project</dt><dd><a href="https://github.com/Django-CRM/Django-CRM/security/advisories/GHSA-7p55-wj7g-mh8h#credits">Published advisory credits</a></dd></div>
 </dl>
 </article>
 <article class="entry" aria-labelledby="invoice-title">
 <span class="badge credit">Public maintainer credit</span>
 <h2 id="invoice-title">InvoicePlane</h2>
 <code class="record-id">GHSA-w6fv-2f29-rc6g</code>
-<p class="summary">The maintainers publicly credited my report about payment-state handling. The GHSA ID appears in their public changelog; publication of the advisory itself is not confirmed here.</p>
+<p class="summary">The maintainers credited my responsible disclosure in their public changelog. The advisory itself is not listed here as published.</p>
 <dl>
 <div><dt>Credit</dt><dd>Responsible disclosure · @santhoshdodo2721</dd></div>
-<div><dt>Public record</dt><dd>Maintainer changelog</dd></div>
+<div><dt>Public record</dt><dd><a href="https://github.com/InvoicePlane/InvoicePlane/blob/develop/.github/CHANGELOG.md#unreleased">Maintainer changelog</a></dd></div>
 <div><dt>Project</dt><dd><a href="https://github.com/InvoicePlane/InvoicePlane">InvoicePlane on GitHub</a></dd></div>
 </dl>
 </article>
 </div>
+<aside class="private-note" aria-labelledby="research-title">
+<h2 id="research-title">Other projects I’ve researched</h2>
+<p>Roundcube and Actual Budget. This list is about my research activity, not a claim of published advisories or public reporter credit.</p>
+</aside>
 <aside class="private-note" aria-labelledby="private-title">
 <h2 id="private-title">Unpublished reports</h2>
 <p>I’ve submitted additional reports privately to maintainers. I don’t list the affected projects, identifiers, or technical details unless the maintainers make them public.</p>
